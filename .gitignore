@@ -1,0 +1,6 @@
+# macOS / 외장 드라이브가 만드는 숨김 파일
+._*
+.DS_Store
+# 에이전트 중간 산출물 (폴더만 유지)
+_workspace/*
+!_workspace/.gitkeep
