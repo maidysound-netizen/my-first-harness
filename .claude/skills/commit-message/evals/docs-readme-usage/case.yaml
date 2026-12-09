@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: docs-readme-usage
+expected_outcome: |
+  README에 실행 방법 섹션을 추가한 스테이지된 변경에 대해 docs 타입의 Conventional Commits 메시지를 만들고 reviewer가 PASS한다.

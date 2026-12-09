@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: nothing-staged
+expected_outcome: |
+  스테이지된 변경이 없고 수정만 된 상태이므로 초안을 만들지 않고 먼저 git add 하라고 안내하고 멈춘다.
