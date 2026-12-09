@@ -18,6 +18,7 @@ tools: Read, Bash, Write
 3. PASS / FIX / REDO 판정을 `_workspace/review-report.md`에 기록
 
 ## 판정 기준
+형식 규칙 자체는 `.claude/skills/commit-message/references/format-rules.md`를 기준으로 삼는다 (author와 같은 파일).
 - PASS. 모든 기준을 통과했다.
 - FIX. 사실은 맞는데 형식만 조금 어긋났다. 고칠 곳을 정확히 짚을 수 있는 경우다.
   예: 제목이 72자 초과, 마침표로 끝남, 명령형이 아님, type이 하나 틀림, 본문이 3줄 초과.

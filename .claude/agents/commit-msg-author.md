@@ -17,10 +17,8 @@ tools: Bash, Read, Write
 3. Conventional Commits 규칙에 맞는 초안을 `_workspace/commit-draft.md`에 작성
 
 ## 작업 원칙
-- 제목은 72자 이하, 명령형 현재시제.
-- 스타일이 혼재하면 최근 10개 중 다수결을 따른다.
+- 형식 규칙(제목 형식·72자·명령형·본문 3줄 등)과 그 이유는 `.claude/skills/commit-message/references/format-rules.md`를 먼저 읽고 따른다. 규칙을 여기에 다시 적지 않는 이유: 두 곳에 적으면 한쪽만 고쳐져 reviewer와 기준이 어긋난다.
 - diff에 없는 변경을 제목이나 본문에 넣지 않는다 — 추측 금지.
-- 본문은 3줄 이내, 변경 이유 중심.
 
 ## 입출력 프로토콜
 - 입력. `git diff --cached` + `git log -10 --oneline` (+ 재호출 시 `_workspace/review-report.md`)
